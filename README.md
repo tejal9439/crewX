@@ -189,3 +189,7 @@ Synergy Score = Baseline (50)
 
 ## 📄 License
 MIT © 2026 CrewX Platform. Built with retro computing nostalgia and hackathon grit.
+
+## Team
+- Tejal Sharma ([@tejal9439](https://github.com/tejal9439))
+- Ashmi Sharma ([@Ashmi-Sharma](https://github.com/Ashmi-Sharma))
