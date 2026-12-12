@@ -1,0 +1,164 @@
+/* ==========================================================================
+   CrewX Design Tokens - tokens.css
+   Self-hosted fonts, surface tokens, border specs, and retro styling tokens
+   ========================================================================== */
+
+/* 1. Self-Hosted Typography */
+@font-face {
+  font-family: 'Silkscreen';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url('/src/assets/fonts/silkscreen.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Press Start 2P';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/src/assets/fonts/press-start-2p.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'VT323';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/src/assets/fonts/vt323.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url('/src/assets/fonts/space-grotesk.woff2') format('woff2');
+}
+
+/* 2. Core Tokens & Shared Design System */
+:root {
+  /* Font Family Definitions */
+  --font-pixel: 'Silkscreen', monospace;
+  --font-press: 'Press Start 2P', monospace;
+  --font-vt: 'VT323', monospace;
+  --font-sans: 'Plus Jakarta Sans', 'Space Grotesk', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+  /* Surfaces & Backgrounds */
+  --surface-dark: #0c0e14;
+  --surface-card: #151821;
+  --surface-elevated: #1e2230;
+  --surface-sunken: #090a0f;
+  --surface-paper: #fffcf0;
+  --surface-paper-dark: #2a2520;
+  --surface-titlebar: #1c202d;
+
+  /* Text Colors (WCAG AA compliant on dark surfaces) */
+  --text-primary: #f3f4f6;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+  --text-dark: #111827;
+
+  /* Retro Borders & Outlines */
+  --border-retro: #000000;
+  --border-subtle: #272c3d;
+  --border-pixel-width: 2px;
+  --border-window-width: 3px;
+  --highlight-retro: #ffffff;
+
+  /* Retro Block Box Shadows */
+  --shadow-retro-sm: 2px 2px 0px #000000;
+  --shadow-retro: 4px 4px 0px #000000;
+  --shadow-retro-lg: 6px 6px 0px #000000;
+  --shadow-retro-xl: 8px 8px 0px #000000;
+
+  /* Default Accent Fallbacks (Theme Overrides these) */
+  --page-accent: #f59e0b;
+  --page-accent-text: #fbbf24;
+  --page-accent-secondary: #f43f5e;
+  --page-accent-light: #fde68a;
+  --page-accent-dark: #b45309;
+  --page-accent-shadow: rgba(245, 158, 11, 0.4);
+
+  /* Transitions */
+  --ease-retro: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --transition-fast: 150ms var(--ease-retro);
+  --transition-normal: 250ms var(--ease-retro);
+}
+
+/* Reduced Motion Fallback */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Retro Utilities */
+.pixel-border {
+  border: var(--border-pixel-width) solid var(--border-retro);
+}
+
+.window-border {
+  border: var(--border-window-width) solid var(--border-retro);
+}
+
+.retro-shadow {
+  box-shadow: var(--shadow-retro);
+}
+
+.retro-shadow-lg {
+  box-shadow: var(--shadow-retro-lg);
+}
+
+.retro-shadow-accent {
+  box-shadow: 4px 4px 0px var(--page-accent);
+}
+
+.retro-shadow-accent-lg {
+  box-shadow: 6px 6px 0px var(--page-accent);
+}
+
+.retro-shadow-secondary {
+  box-shadow: 4px 4px 0px var(--page-accent-secondary);
+}
+
+.retro-inset {
+  box-shadow: inset 2px 2px 0px rgba(0,0,0,0.6), inset -1px -1px 0px rgba(255,255,255,0.1);
+}
+
+.retro-raised {
+  box-shadow: inset 1px 1px 0px rgba(255,255,255,0.2), inset -2px -2px 0px rgba(0,0,0,0.5);
+}
+
+/* Pixel Art crisp rendering */
+.pixel-rendering {
+  image-rendering: pixelated;
+  image-rendering: -moz-crisp-edges;
+  image-rendering: crisp-edges;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--surface-sunken);
+  border-left: 2px solid var(--border-retro);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--surface-elevated);
+  border: 2px solid var(--border-retro);
+  box-shadow: inset 1px 1px 0px rgba(255,255,255,0.2);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--page-accent);
+}

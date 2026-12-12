@@ -1,0 +1,180 @@
+@import './styles/tokens.css';
+@import './styles/theme.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Base Reset & Typography defaults */
+@layer base {
+  html {
+    font-size: 16px;
+    font-family: var(--font-sans);
+    background-color: var(--surface-dark);
+    color: var(--text-primary);
+    color-scheme: dark;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    background-color: var(--surface-dark);
+    font-family: var(--font-sans);
+    font-size: 1rem;
+    line-height: 1.6;
+    font-weight: 400;
+    letter-spacing: normal;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    line-height: 1.25;
+    font-weight: 700;
+  }
+
+  p, li, td, th, input, textarea, select {
+    letter-spacing: normal;
+  }
+}
+
+/* Custom focus ring for keyboard navigation */
+:focus-visible {
+  outline: 3px solid var(--page-accent) !important;
+  outline-offset: 2px !important;
+}
+
+/* Interactive retro button standard states */
+.btn-retro {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-family: var(--font-sans);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: 0.01em;
+  padding: 0.5rem 1rem;
+  border: 2px solid var(--border-retro);
+  background: var(--surface-card);
+  color: var(--text-primary);
+  box-shadow: 3px 3px 0px #000000;
+  cursor: pointer;
+  user-select: none;
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+.btn-retro:hover:not(:disabled) {
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0px var(--page-accent);
+}
+
+.btn-retro:active:not(:disabled) {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0px #000000;
+}
+
+.btn-retro-accent {
+  background: var(--page-accent);
+  color: #000000;
+  font-weight: 700;
+  border-color: #000000;
+  box-shadow: 3px 3px 0px #000000;
+}
+
+.btn-retro-accent:hover:not(:disabled) {
+  background: var(--page-accent-light);
+  box-shadow: 4px 4px 0px var(--page-accent-dark);
+}
+
+.btn-retro:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  box-shadow: 2px 2px 0px #000000;
+}
+
+/* Print Stylesheet for Retro Resume Window Export */
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+
+  /* Hide taskbars, navigation, desktop wallpapers, and non-printable elements */
+  header,
+  footer,
+  nav,
+  .no-print,
+  [data-no-print="true"] {
+    display: none !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+
+  /* Reset retro containers to clean printable format */
+  .retro-window-container,
+  [data-theme="profile"],
+  [data-theme="history"] {
+    background: #ffffff !important;
+    color: #000000 !important;
+    box-shadow: none !important;
+    border: 2px solid #000000 !important;
+    padding: 0 !important;
+  }
+
+  .bg-surface-dark,
+  .bg-surface-card,
+  .bg-surface-sunken {
+    background: #ffffff !important;
+    color: #000000 !important;
+    border-color: #333333 !important;
+  }
+
+  * {
+    color: #000000 !important;
+    text-shadow: none !important;
+  }
+}
+
+/* Retro Window Nudge Animation (Messenger Style) */
+@keyframes retro-nudge {
+  0% { transform: translate(0, 0) rotate(0deg); }
+  15% { transform: translate(-6px, 4px) rotate(-1deg); }
+  30% { transform: translate(6px, -4px) rotate(1deg); }
+  45% { transform: translate(-5px, -3px) rotate(-1deg); }
+  60% { transform: translate(5px, 3px) rotate(1deg); }
+  75% { transform: translate(-3px, 2px) rotate(0deg); }
+  90% { transform: translate(3px, -2px) rotate(0deg); }
+  100% { transform: translate(0, 0) rotate(0deg); }
+}
+
+.animate-nudge {
+  animation: retro-nudge 0.5s cubic-bezier(0.36, 0.07, 0.19, 0.97) both;
+}
+
+/* Accessible high-contrast accent text on dark surfaces */
+.text-accent {
+  color: var(--page-accent-text, var(--page-accent));
+}
+
+.hover\:text-accent:hover {
+  color: var(--page-accent-text, var(--page-accent));
+}
+
+.group:hover .group-hover\:text-accent {
+  color: var(--page-accent-text, var(--page-accent));
+}
+
+/* Constrain long-form paragraph measure to 60-75 characters */
+.prose-measure {
+  max-width: 68ch;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-nudge {
+    animation: none !important;
+  }
+}
+

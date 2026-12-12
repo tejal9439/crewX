@@ -1,0 +1,1 @@
+"""CrewX backend apps package."""

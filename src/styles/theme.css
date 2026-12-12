@@ -1,0 +1,207 @@
+/* ==========================================================================
+   CrewX Per-Page Theming - theme.css
+   All 18 per-page accent palettes defined in PROJECT_SPEC.md
+   WCAG AA compliant contrast with vibrant retro identities
+   ========================================================================== */
+
+/* 1. Home - Warm Amber, Coral and Wood Tones */
+:root[data-theme="home"],
+.theme-home {
+  --page-accent: #f59e0b;
+  --page-accent-text: #fbbf24;
+  --page-accent-secondary: #f43f5e;
+  --page-accent-light: #fef3c7;
+  --page-accent-dark: #92400e;
+  --page-accent-wood: #78350f;
+  --page-accent-shadow: rgba(245, 158, 11, 0.45);
+}
+
+/* 2. About - Teal and Mint */
+:root[data-theme="about"],
+.theme-about {
+  --page-accent: #0d9488;
+  --page-accent-text: #2dd4bf;
+  --page-accent-secondary: #10b981;
+  --page-accent-light: #ccfbf1;
+  --page-accent-dark: #115e59;
+  --page-accent-shadow: rgba(13, 148, 136, 0.45);
+}
+
+/* 3. Browse Competitions - Electric Blue and Cyan */
+:root[data-theme="browse-competitions"],
+.theme-browse-competitions {
+  --page-accent: #2563eb;
+  --page-accent-text: #60a5fa;
+  --page-accent-secondary: #06b6d4;
+  --page-accent-light: #dbeafe;
+  --page-accent-dark: #1e40af;
+  --page-accent-shadow: rgba(37, 99, 235, 0.45);
+}
+
+/* 4. Competition Details - Indigo and Violet */
+:root[data-theme="competition-details"],
+.theme-competition-details {
+  --page-accent: #4f46e5;
+  --page-accent-text: #a5b4fc;
+  --page-accent-secondary: #8b5cf6;
+  --page-accent-light: #e0e7ff;
+  --page-accent-dark: #3730a3;
+  --page-accent-shadow: rgba(79, 70, 229, 0.45);
+}
+
+/* 5. Register - Lime and Emerald */
+:root[data-theme="register"],
+.theme-register {
+  --page-accent: #84cc16;
+  --page-accent-text: #a3e635;
+  --page-accent-secondary: #10b981;
+  --page-accent-light: #ecfccb;
+  --page-accent-dark: #4d7c0f;
+  --page-accent-shadow: rgba(132, 204, 22, 0.45);
+}
+
+/* 6. Login - Magenta and Pink */
+:root[data-theme="login"],
+.theme-login {
+  --page-accent: #d946ef;
+  --page-accent-text: #f0abfc;
+  --page-accent-secondary: #ec4899;
+  --page-accent-light: #fae8ff;
+  --page-accent-dark: #a21caf;
+  --page-accent-shadow: rgba(217, 70, 239, 0.45);
+}
+
+/* 7. Contact Us - Orange and Sunflower */
+:root[data-theme="contact"],
+.theme-contact {
+  --page-accent: #ea580c;
+  --page-accent-text: #fb923c;
+  --page-accent-secondary: #eab308;
+  --page-accent-light: #ffedd5;
+  --page-accent-dark: #9a3412;
+  --page-accent-shadow: rgba(234, 88, 12, 0.45);
+}
+
+/* 8. Dashboard - Deep Purple with Neon Cyan Highlights */
+:root[data-theme="dashboard"],
+.theme-dashboard {
+  --page-accent: #7c3aed;
+  --page-accent-text: #c4b5fd;
+  --page-accent-secondary: #00f5ff;
+  --page-accent-light: #ede9fe;
+  --page-accent-dark: #5b21b6;
+  --page-accent-shadow: rgba(124, 58, 237, 0.45);
+}
+
+/* 9. My Profile - Rose and Peach */
+:root[data-theme="profile"],
+.theme-profile {
+  --page-accent: #f43f5e;
+  --page-accent-text: #fda4af;
+  --page-accent-secondary: #fb923c;
+  --page-accent-light: #ffe4e6;
+  --page-accent-dark: #be123c;
+  --page-accent-shadow: rgba(244, 63, 94, 0.45);
+}
+
+/* 10. Find Teammates - Sky Blue and Aqua */
+:root[data-theme="find-teammates"],
+.theme-find-teammates {
+  --page-accent: #0284c7;
+  --page-accent-text: #38bdf8;
+  --page-accent-secondary: #14b8a6;
+  --page-accent-light: #e0f2fe;
+  --page-accent-dark: #0369a1;
+  --page-accent-shadow: rgba(2, 132, 199, 0.45);
+}
+
+/* 11. Recommended - Gold and Fuchsia (Synergy % Rings) */
+:root[data-theme="recommended"],
+.theme-recommended {
+  --page-accent: #eab308;
+  --page-accent-text: #facc15;
+  --page-accent-secondary: #c026d3;
+  --page-accent-light: #fef9c3;
+  --page-accent-dark: #a16207;
+  --page-accent-shadow: rgba(234, 179, 8, 0.45);
+}
+
+/* 12. Create Team - Green and Yellow */
+:root[data-theme="create-team"],
+.theme-create-team {
+  --page-accent: #16a34a;
+  --page-accent-text: #4ade80;
+  --page-accent-secondary: #eab308;
+  --page-accent-light: #dcfce7;
+  --page-accent-dark: #15803d;
+  --page-accent-shadow: rgba(22, 163, 74, 0.45);
+}
+
+/* 13. My Teams - Royal Blue and Orange */
+:root[data-theme="my-teams"],
+.theme-my-teams {
+  --page-accent: #1d4ed8;
+  --page-accent-text: #60a5fa;
+  --page-accent-secondary: #ea580c;
+  --page-accent-light: #dbeafe;
+  --page-accent-dark: #1e40af;
+  --page-accent-shadow: rgba(29, 78, 216, 0.45);
+}
+
+/* 14. Team Chat - Violet and Mint (Message Bubbles) */
+:root[data-theme="team-chat"],
+.theme-team-chat {
+  --page-accent: #8b5cf6;
+  --page-accent-text: #c4b5fd;
+  --page-accent-secondary: #10b981;
+  --page-accent-light: #ede9fe;
+  --page-accent-dark: #6d28d9;
+  --page-accent-shadow: rgba(139, 92, 246, 0.45);
+}
+
+/* 15. Team Tasks - Kanban Red/Amber/Green */
+:root[data-theme="team-tasks"],
+.theme-team-tasks {
+  --page-accent: #3b82f6;
+  --page-accent-text: #60a5fa;
+  --page-accent-secondary: #10b981;
+  --kanban-todo: #ef4444;
+  --kanban-progress: #f59e0b;
+  --kanban-done: #10b981;
+  --page-accent-light: #dbeafe;
+  --page-accent-dark: #1d4ed8;
+  --page-accent-shadow: rgba(59, 130, 246, 0.45);
+}
+
+/* 16. Notifications - Red-Orange Alert Accents */
+:root[data-theme="notifications"],
+.theme-notifications {
+  --page-accent: #ff4500;
+  --page-accent-text: #fb923c;
+  --page-accent-secondary: #f97316;
+  --page-accent-light: #ffedd5;
+  --page-accent-dark: #c2410c;
+  --page-accent-shadow: rgba(255, 69, 0, 0.45);
+}
+
+/* 17. Ratings and Score - Gold Stars with Purple */
+:root[data-theme="ratings-score"],
+.theme-ratings-score {
+  --page-accent: #eab308;
+  --page-accent-text: #facc15;
+  --page-accent-secondary: #9333ea;
+  --page-accent-light: #fef9c3;
+  --page-accent-dark: #7e22ce;
+  --page-accent-shadow: rgba(234, 179, 8, 0.45);
+}
+
+/* 18. History - Copper and Teal Timeline */
+:root[data-theme="history"],
+.theme-history {
+  --page-accent: #c2410c;
+  --page-accent-text: #fdba74;
+  --page-accent-secondary: #0d9488;
+  --page-accent-light: #ffedd5;
+  --page-accent-dark: #7c2d12;
+  --page-accent-shadow: rgba(194, 65, 12, 0.45);
+}
